@@ -1,0 +1,4 @@
+Por que Java permite escrever programas mais eficientes ao utilizar várias threads?
+R: Vantagem do uso de várias threads (multithreads): permite a
+   criação de programas eficientes, pois é possível utilizar o tempo
+   ocioso que está presente em quase todos os programas.
